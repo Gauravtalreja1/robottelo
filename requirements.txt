@@ -1,6 +1,6 @@
 # Version updates managed by dependabot
 
-apypie==0.7.1
+apypie==0.8.0
 broker[satlab,docker,ssh2_python]==0.7.3
 cryptography==43.0.3
 deepdiff==8.6.1
